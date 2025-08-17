@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +8,7 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="mediaqueries.css">
 </head>
+
 <body>
     <nav id="desktop-nav">
         <div class="logo">Prav'S</div>
@@ -20,23 +22,23 @@
         </div>
     </nav>
 
-    <nav id="hamburger-nav"  >
-        <div class="logo" > Prav'S</div>
+    <nav id="hamburger-nav">
+        <div class="logo"> Prav'S</div>
         <div class="hamburger-menu">
             <div class="hamburger-icon" onclick="toggleMenu()">
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
-        <div class="menu-links">
-            <li><a href="#about" onclick="toggleMenu()">About</a></li>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="menu-links">
+                <li><a href="#about" onclick="toggleMenu()">About</a></li>
                 <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
                 <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
                 <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
-        </div>
+            </div>
         </div>
 
-        
+
     </nav>
 
 
@@ -53,15 +55,153 @@
                 <button class="btn btn-color-1" onclick="location.href='./#contact'">Contact Info</button>
             </div>
             <div id="socials-container">
-                <img src="./assets/linkedin.png" alt="My LinkedIn Profile" 
-                class="icon" onclick="location.href='https://linkedin.com/in/praveenrpsalame'">
-                <img src="./assets/github.png" alt="My Git-Hub" 
-                class="icon" onclick="location.href='https://github.com/salamepraveen'">
+                <img src="./assets/linkedin.png" alt="My LinkedIn Profile" class="icon"
+                    onclick="location.href='https://linkedin.com/in/praveenrpsalame'">
+                <img src="./assets/github.png" alt="My Git-Hub" class="icon"
+                    onclick="location.href='https://github.com/salamepraveen'">
             </div>
         </div>
     </section>
+    <section id="about">
+        <p class="section__text__p1">Get To Know More</p>
+        <h1 class="title">About Me</h1>
+        <div class="section-container">
+            <div class="section__pic-container">
+                <img src="./assets/profile.jpeg" alt="profile pic" class="about-pic">
+            </div>
+            <div class="about-details-container">
+                <div class="about-containers">
+                    <div class="details-container">
+                        <img src="./assets/certi.png" alt="Experience icon">
+                        <h3>Experience</h3>
+                        <p>1+ years <br>Full Stack Development</p>
+                    </div>
+                    <div class="details-container">
+                        <img src="./assets/education.png" alt="Education icon">
+                        <h3>Education</h3>
+                        <p>Pusrsuing B.Tech Bachelors of Technology <br> specialization in Artificial Intelligence &
+                            Machine Learning</p>
+                    </div>
+                </div>
 
+                <div class="text-container">
+                    <p>
+                        I specialize in building seamless, scalable, and interactive applications.
+                        With expertise in both frontend and backend, I work with modern frameworks and tools
+                        to craft user-friendly experiences.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#experience'">
+
+
+    </section>
+    <section id="experience">
+        <p class="section__text__p1">Explore My</p>
+        <h1 class="title">Experience</h1>
+        <div class="experience-details-container">
+            <div class="about-containers">
+                <div class="details-container">
+                    <h2 class="experience-sub-title">Frontend Development</h2>
+                    <div class="article-container">
+                        <article>
+                            <img src="./assets/verified.png" alt="Experince icon" class="icon">
+                            <div>
+                                <h3>HTML</h3>
+                                <p>Experienced</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/verified.png" alt="Experince icon" class="icon">
+                            <div>
+                                <h3>CSS</h3>
+                                <p>Experienced</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/verified.png" alt="Experince icon" class="icon">
+                            <div>
+                                <h3>JavaScript</h3>
+                                <p>Intermediate</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/verified.png" alt="Experince icon" class="icon">
+                            <div>
+                                <h3>ReactJs</h3>
+                                <p>Intermediate</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/verified.png" alt="Experince icon" class="icon">
+                            <div>
+                                <h3>BootStrap</h3>
+                                <p>Intermediate</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/verified.png" alt="Experince icon" class="icon">
+                            <div>
+                                <h3>TypeScript</h3>
+                                <p>Intermediate</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <div class="details-container">
+                    <h2 class="experience-sub-title">Backend Development</h2>
+                    <div class="article-container">
+                        <article>
+                            <img src="./assets/verified.png" alt="Experince icon" class="icon">
+                            <div>
+                                <h3>Java</h3>
+                                <p>Experienced</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/verified.png" alt="Experince icon" class="icon">
+                            <div>
+                                <h3>NodeJs</h3>
+                                <p>Experienced</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/verified.png" alt="Experince icon" class="icon">
+                            <div>
+                                <h3>ExpressJs</h3>
+                                <p>Intermediate</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/verified.png" alt="Experince icon" class="icon">
+                            <div>
+                                <h3>MongoDB</h3>
+                                <p>Intermediate</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/verified.png" alt="Experince icon" class="icon">
+                            <div>
+                                <h3>PostgresSQL</h3>
+                                <p>Intermediate</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/verified.png" alt="Experince icon" class="icon">
+                            <div>
+                                <h3>expressJS</h3>
+                                <p>Intermediate</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#experience'">
+    </section>
 
     <script src="script.js"></script>
 </body>
+
 </html>
